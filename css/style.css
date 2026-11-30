@@ -757,7 +757,7 @@ button, input, textarea { font: inherit; color: inherit; margin: 0; }
   #contact .fl { margin-top: 25px; }
   #contact .form-wrap > .fl:first-of-type { margin-top: 0; }
   #contact .fl:nth-of-type(2) { margin-top: 25px; }
-  #contact .fl:nth-of-type(6) { margin-top: 40px; }
+  #contact .fl:nth-of-type(7) { margin-top: 40px; }
 
   #faq .lead { margin-top: 10px; text-align: center; }
   #org .lead { margin-top: 10px; text-align: center; }
@@ -830,7 +830,7 @@ button, input, textarea { font: inherit; color: inherit; margin: 0; }
   .f1842 { font-size: 16px !important; }
   .f18 { font-size: 15px !important; }
   .f17 { font-size: 15px !important; }
-  .f16 { font-size: 10px !important; }
+  .f16 { font-size: 15px !important; }
   .f15 { font-size: 10px !important; }
   .f13 { font-size: 12.5px !important; }
   .f12 { font-size: 11.5px !important; }
@@ -992,7 +992,7 @@ button, input, textarea { font: inherit; color: inherit; margin: 0; }
   .vc > .vh { margin-top: 15px; }
   .vc > .vav { position: absolute !important; right: 2px !important; top: 6px !important; width: 95px !important; height: 93px !important; }
   .vc > .vat { margin-top: 21px; }
-  .vc > .vb { margin-top: 30px; white-space: normal; }
+  .vc > .vb { margin-top: 20px; white-space: normal; }
   #voice .vc { flex: none; width: 251px; }
   .vc-grid { display: block; min-width: 0; }
   .vc-stage { display: flex; flex-direction: column; width: 251px; margin: 0 auto; }
@@ -1055,7 +1055,7 @@ button, input, textarea { font: inherit; color: inherit; margin: 0; }
   #contact .fl { margin-top: 15px; }
   #contact .form-wrap > .fl:first-of-type { margin-top: 0; }
   #contact .fl:nth-of-type(2) { margin-top: 30px; }
-  #contact .fl:nth-of-type(6) { margin-top: 35px; }
+  #contact .fl:nth-of-type(7) { margin-top: 35px; }
 
   #faq .lead { margin-top: 10px; text-align: center; }
   #org .lead { margin-top: 10px; text-align: center; }
@@ -1329,7 +1329,7 @@ button, input, textarea { font: inherit; color: inherit; margin: 0; }
   #contact .fl { margin-top: 51px; }
   #contact .form-wrap > .fl:first-of-type { margin-top: 0; }
   #contact .fl:nth-of-type(2) { margin-top: 54px; }
-  #contact .fl:nth-of-type(6) { margin-top: 83px; }
+  #contact .fl:nth-of-type(7) { margin-top: 83px; }
   #contact .radio-row { display: flex !important; flex-wrap: wrap; gap: 28px; margin-top: 18px; }
   #contact .field { width: 100% !important; height: 57px !important; margin-top: 11px; }
   #contact textarea.field { height: 143px !important; }
@@ -1346,4 +1346,40 @@ button, input, textarea { font: inherit; color: inherit; margin: 0; }
   .sec-footer .sns-row { grid-column: 3; grid-row: 1 / span 2; display: flex !important; gap: 10px; margin-top: 7px; }
   .sec-footer .in > p:nth-of-type(3) { grid-column: 1 / -1; grid-row: 3; margin-top: 1px; }
   .sec-footer .sns { width: 55px !important; height: 55px !important; flex: 0 0 55px; }
+}
+
+/* ===== 開催日程 ===== */
+.sec-sched { background: #fff; padding: 84px 0 92px; }
+.sched-in { max-width: 1280px; margin: 0 auto; padding: 0 20px; }
+.sched-h { font-size: 40px; font-weight: 700; text-align: center; }
+.sched-en { font-size: 24px; font-weight: 700; color: #E5569A; text-align: center; margin-top: 6px; letter-spacing: 2px; }
+.sched-lead { font-size: 20px; text-align: center; line-height: 30px; margin-top: 22px; }
+.sched-row { display: flex; gap: 20px; justify-content: center; margin-top: 48px; }
+.sched-card { flex: 1 1 0; max-width: 280px; background: #FCFBF2; border: 3px solid #E4E4E4; border-radius: 12px; overflow: hidden; }
+.sched-phwrap { position: relative; }
+.sched-photo { width: 100%; height: 150px; object-fit: cover; display: block; }
+.sched-card.closed .sched-photo { filter: grayscale(70%); opacity: .75; }
+.sched-date { position: absolute; top: 10px; right: 10px; background: #E5569A; color: #fff; font-size: 17px; font-weight: 700; padding: 6px 11px; border-radius: 6px; }
+.sched-card.closed .sched-date { background: #8A8A8A; }
+.sched-body { padding: 14px 16px 16px; }
+.sched-venue { font-size: 20px; font-weight: 700; white-space: nowrap; }
+.sched-addr { font-size: 13px; color: #666; margin-top: 3px; white-space: nowrap; }
+.sched-time { font-size: 14px; margin-top: 9px; display: flex; align-items: center; gap: 6px; white-space: nowrap; }
+.sched-clock { flex: 0 0 auto; }
+.sched-btns { display: flex; gap: 8px; margin-top: 14px; }
+.sched-apply { flex: 1.45; text-align: center; background: #E5569A; color: #fff; font-size: 13.5px; font-weight: 700; border-radius: 8px; padding: 11px 0; text-decoration: none; white-space: nowrap; }
+.sched-apply.off { background: #B9B9B9; }
+.sched-map { flex: 1; text-align: center; background: #fff; color: #333; font-size: 13.5px; font-weight: 700; border: 2px solid #C9C9C9; border-radius: 8px; padding: 10px 0; text-decoration: none; white-space: nowrap; }
+.sched-note { text-align: center; font-size: 15px; color: #666; margin-top: 34px; }
+@media (min-width: 551px) and (max-width: 1023px) {
+  .sched-row { flex-wrap: wrap; }
+  .sched-card { flex: 0 0 calc(50% - 10px); max-width: none; }
+}
+@media (max-width: 550px) {
+  .sec-sched { padding: 60px 0 64px; }
+  .sched-h { font-size: 30px; }
+  .sched-en { font-size: 18px; }
+  .sched-lead { font-size: 16px; line-height: 26px; }
+  .sched-row { flex-direction: column; align-items: center; }
+  .sched-card { width: 100%; max-width: 340px; flex: none; }
 }

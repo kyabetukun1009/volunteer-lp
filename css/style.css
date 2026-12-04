@@ -182,7 +182,7 @@ button, input, textarea { font: inherit; color: inherit; margin: 0; }
   padding: 13px 24px;
   border-bottom: 1px solid rgba(255, 255, 255, .14);
 }
-.gnav a:last-child { border-bottom: 0; }
+.gnav li:last-child a { border-bottom: 0; }
 .gnav a.gnav-tel { font-size: 15px; white-space: nowrap; }
 .gnav a:hover { background: rgba(255, 255, 255, .08); }
 .tag {
@@ -539,7 +539,7 @@ button, input, textarea { font: inherit; color: inherit; margin: 0; }
   .ov-box .ov-t { padding: 0; white-space: nowrap; }
   #overview .ov-stage .f26 { font-size: 26px !important; }
   #overview .ov-stage .f24 { font-size: 24px !important; }
-  .ov-box > .ov-note { grid-column: 1 / -1; padding: 13px 2px 0; }
+  .ov-box .ov-note { grid-column: 1 / -1; padding: 13px 2px 0; }
   .ov-box .ext { width: 22px; height: 22px; margin-left: 8px; vertical-align: -4px; }
 
   /* ----- 当日の役割 ----- */
@@ -883,7 +883,7 @@ button, input, textarea { font: inherit; color: inherit; margin: 0; }
 .ov-item { display: flex; align-items: center; border-bottom: 2px dashed #C6C6C6; }
   .ov-box .ico { width: 34px !important; height: 34px !important; margin: 5px 0px 5px 20px; flex: 0 0 auto; }
   .ov-box .ov-t { padding: 10px 10px; }
-  .ov-box > .ov-note { grid-column: 1 / -1; padding: 5px 0 0; }
+  .ov-box .ov-note { grid-column: 1 / -1; padding: 5px 0 0; }
   .ov-box .ext { width: 18px; height: 18px; margin-left: 6px; }
 
   /* ----- 当日の役割 ----- */
@@ -1104,7 +1104,7 @@ button, input, textarea { font: inherit; color: inherit; margin: 0; }
   }
   #overview .ov-item .ico { flex: 0 0 auto; }
   #overview .ov-t { white-space: nowrap; }
-  #overview .ov-box > .ov-note { grid-column: 1 / -1; padding: 13px 2px 0; }
+  #overview .ov-box .ov-note { grid-column: 1 / -1; padding: 13px 2px 0; }
   #overview .ov-box .ext { width: 22px; height: 22px; margin-left: 8px; vertical-align: -4px; }
 }
 
@@ -1383,3 +1383,14 @@ button, input, textarea { font: inherit; color: inherit; margin: 0; }
   .sched-row { flex-direction: column; align-items: center; }
   .sched-card { width: 100%; max-width: 340px; flex: none; }
 }
+
+/* ===== semantic lists ===== */
+.lst-c { display: contents; }
+ul.lst-c, dl.lst-c { list-style: none; margin: 0; padding: 0; }
+.gnav ul { display: flex; flex-direction: column; list-style: none; margin: 0; padding: 0; }
+.gnav li a { display: block; }
+#org dt, #org dd { margin: 0; }
+.privacy-ol { list-style: none; margin: 0; padding: 0; }
+.privacy li { margin: 0 0 8px; }
+.radio > label { display: flex; align-items: center; cursor: pointer; }
+ul.radio-row { list-style: none; padding: 0; margin-left: 0; margin-right: 0; margin-bottom: 0; }
